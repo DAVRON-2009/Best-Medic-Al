@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Onlayn ta'lim platformasi</title>
+<style>
+  :root{
+    --brand:#2979ff; --bg:#4fc4d913; --text:#1f2837; --card:#f0f2f5;
+  }
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
+  a{color:inherit;text-decoration:none}
+  /* HEADER */
+  .wrap{max-width:1024px;margin:auto;padding:0 20px}
+  header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e9edf3}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;font-weight:700}
+  .logo-mark{width:22px;height:22px;margin-right:10px;background:linear-gradient(135deg,var(--brand),#7cc8ff);border-radius:4px;transform:skewX(-10deg)}
+  .menu a{margin-left:18px;padding:10px 14px;border-radius:10px}
+  .menu a:hover{background:#eef4ff}
+  /* HERO */
+  .hero{padding:64px 0 48px}
+  .card{background:var(--card);border:1px solid #e9edf3;border-radius:20px;padding:38px}
+  .title{font-size:36px;font-weight:800;margin:6px 0 14px}
+  .subtitle{color:#51607a}
+  .btn{display:inline-block;margin-top:18px;background:var(--brand);color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;box-shadow:0 8px 26px rgba(41,121,255,.25)}
+  .btn:hover{filter:brightness(.95)}
+  /* SECTIONS (single-file router) */
+  .section{display:none}
+  .home:target,.about:target,.courses:target,.contact:target{display:block}
+  /* Default view = home */
+  body:not(:target) .home{display:block}
+  /* CONTENT STYLES */
+  h2{margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:720px){.title{font-size:44px}.grid{grid-template-columns:1fr 1fr}}
+  .block{background:var(--card);border:1px solid #e9edf3;border-radius:16px;padding:18px}
+  .muted{color:#5f6e86}
+  /* CONTACT LIST */
+  .contact-list{display:grid;gap:12px}
+  .row{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid #e9edf3;background:#fff;border-radius:12px}
+  .ico{width:22px;height:22px;display:inline-block}
+  .foot{margin-top:16px;font-size:14px;color:#6b7a94}
+</style>
+</head>
+<body id="home">
+  <header>
+    <div class="wrap nav">
+      <div class="logo"><span class="logo-mark"></span>Best Medic-Al</div>
+      <nav class="menu">
+        <!-- har biri yangi oynada tegishli bo‘limni ochadi -->
+        <a href="#about" target="_blank">Biz haqimizda</a>
+        <!--<a href="#courses" target="_blank">Kurslarimiz haqida</a>-->
+        <a href="#contact" target="_blank">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HOME -->
+    <section id="home" class="home section">
+      <div class="card">
+        <div class="subtitle">Best Medic-Al ga xush kelibsiz</div>
+        <h1 class="title">Kimyo va biologiya fanlarini sifatli o‘rgatishni taklif qilamiz</h1>
+        <p class="subtitle">kurslarimiz haqida malumot olish uchun tugmani bosing</p>
+        <a class="btn" href="#courses" target="_blank">Kurslarimiz</a>
+      </div>
+    </section>
+
+<!-- ABOUT -->
+<section id="about" class="about section">
+  <div class="grid">
+
+    <div class="block">
+      <h2>Biz haqimizda</h2>
+      <p class="muted">
+        Videolar
+      </p>
+
+<!-- Video oyna (bir nechta video galereya) -->
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; border-radius:12px; overflow:hidden; border:1px solid hsl(236, 80%, 50%); margin-top:15px;">
+  
+  <video width="100%" controls>
+    <source src="videos/IMG_0585.mp4" type="video/mp4">
+  </video>
+
+  <video width="100%" controls>
+    <source src="videos/IMG_0586.mp4" type="video/mp4">    
+  </video>
+
+  <video width="100%" controls>
+    <source src="videos/IMG_0587.mp4" type="video/mp4">    
+  </video>
+
+  <video width="100%" controls>
+    <source src="videos/IMG_0589.mp4" type="video/mp4">    
+  </video>
+
+</div>
+    </div>
+  <div class="block">
+    <h2>Biz Haqimizda</h2>
+    <p class="muted">
+      Malumotlar
+    </p>
+    <p>
+      🤗  FARZANDINGIZ O‘QIMISHLI VA YAXSHI DAROMADLI KASB EGASI BO‘LSIN DESANGIZ — BU IMKONIYAT SIZ UCHUN !  👇
+
+
+🧪 Best Medical Center — biologiya, kimyo, matematika va ingliz tili fanlaridan tayyorlov kurslari.
+
+—————————————————
+
+
+📌 O‘quv to‘lovlari (oyiga):
+💸 250 ming – 300 ming – 400 ming so‘m (guruh va fanlarga qarab)
+🗓 Darslar haftasiga 6–7 kun
+🗣Yangi kelganlarga 1 hafta bepul darslar . 
+—————————————————
+
+
+
+🎓 Nimalar o‘rgatiladi?
+
+⚫ DTM va sertifikat darslari (biologiya, kimyo)
+🖤 Laboratoriya amaliyotlari (har oy 4–5 marta)
+✅ Nazariya + amaliyot asosida chuqur o‘rganish
+✅ Kuchli repetitorlar va individual yondashuv
+
+—————————————————
+
+ 
+👨‍🏫 
+Ustoz: 
+Bexruz Rustamovning shaxsan uzi dars beradi tajribali, ishonchli va natijaga ishlaydigan Repitetorlardan biri 
+
+
+📈 Natijalarimiz:
+
+Oldingi yillarda ko‘plab o‘quvchilarimiz oliygohlarga kirgan va yuqori ball to‘plagan!
+
+—————————————————
+
+
+
+✅ Afzalliklar:
+
+💎 6 yillik bilimni 1–2 yilda samarali o‘rgatamiz
+🧑‍💻 Darslar jonli, tushunarli va motivatsion
+🧠Dars maxsus mexanizim qattiq tartib sistema asosida 
+👥 Ota-onalar bilan doimiy aloqada bo‘lamiz
+
+❗ Farzandingiz kelajagi uchun birinchi qadamingizni bugun xozzir  tashlang!
+    </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="courses section">
+      <div class="block">
+        <h2>Kurslarimiz haqida</h2>
+        <!--<p class="muted">Bu bo‘limda</p>-->
+        <ul>
+          <li>DTM va sertifikat darslari</li>
+          <li>Labaratoriya amaliyotlari</li>
+          <!--<li>Mobil ilovalar</li>-->
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <div class="block">
+        <h2>Aloqa</h2>
+        <div class="contact-list">
+          <div class="row">
+            <!-- Telegram (inline SVG) -->
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 15.6l-.4 5.6 3.1-3.3 4.9 3.5c.6.3 1.1.1 1.3-.6l2.9-13.8c.2-.9-.3-1.3-1.1-1l-19 7.3c-.9.3-.9.9-.2 1.1l4.9 1.5 11.3-7.1-12 8.8c-.4.3-.6.7-.5 1.2z" fill="#1486e2"/></svg>
+            <a href="https://t.me/biologiyarepitetor" target="_blank">Telegram kanalimiz</a>
+          </div>
+
+          <div class="row">
+            <!-- Phone -->
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.7 3.4 4.2 6 7.6 7.6l2.5-2.5c.3-.3.7-.4 1.1-.3 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 .9V21c0 .6-.4 1-1 1C10.8 22 2 13.2 2 2.9 2 2.4 2.4 2 2.9 2H6c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.3 1.1L6.6 10.8z" fill="#3dc51b"/></svg>
+            <a href="tel:+998942855814">+998 94 285 58 14</a>
+          </div>
+
+          <div class="row">
+            <!-- YouTube -->
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.5s-.2-1.7-.9-2.4c-.8-.9-1.8-.9-2.3-1C16.7 3.8 12 3.8 12 3.8h0s-4.7 0-7.8.3c-.5.1-1.5.1-2.3 1C1.2 5.8 1 7.5 1 7.5S.8 9.6.8 11.7v.6C.8 14.4 1 16.5 1 16.5s.2 1.7.9 2.4c.8.9 1.9.9 2.4 1 1.7.2 7.7.3 7.7.3s4.7 0 7.8-.3c.5-.1 1.5-.1 2.3-1 .7-.7.9-2.4.9-2.4s.2-2.1.2-4.2v-.6c0-2.1-.2-4.2-.2-4.2zM9.8 14.9V7.9l6 3.5-6 3.5z" fill="#f50707"/></svg>
+            <a href="https://youtube.com/@Best_Medical" target="_blank">YouTube kanalimiz</a>
+          </div>
+
+          <div class="row" style="
+            border: 2px solid rgb(109, 24, 212);
+            background-color: #eff0f3;
+            padding: 10px;
+            margin: 10px 0;
+            text-align: center;
+            font-weight: bold;">
+            <!-- Code -->
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.7 16.7L3.9 12l4.8-4.7 1.4 1.4L6.7 12l3.6 3.3-1.6 1.4zm6.6 0l-1.4-1.4L17.6 12l-3.7-3.3 1.4-1.4L20.1 12l-4.8 4.7z" fill="#000000"/></svg>
+            Sayt yaratuvchisi: Davronbek Muqimov
+          </div>
+        </div>
+
+        <div class="foot">Dasturchi bilan bog'lanish-> <a href="tel:+998901234567">+998 77 167 61 09</a></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
